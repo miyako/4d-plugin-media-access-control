@@ -9,7 +9,7 @@ on:
       - 'tests/**'
       - '.github/workflows/ownership.yml'
   push:
-    branches: [master, miyako-media-access-ownership-audit]
+    branches: [main, miyako-media-access-ownership-audit]
     paths:
       - 'support/**'
       - '4D Plugin API/**'
